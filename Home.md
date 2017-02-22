@@ -1,8 +1,9 @@
 **GCD vs NSOperationQueue**
 
-** Core data **
+**Core data**
 
-** Architecture **
+**Architecture**
+
 _Viper_
 _MVVM_
 _MVC_
